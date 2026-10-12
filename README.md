@@ -28,11 +28,11 @@ An agent layer handles multi-step queries (retrieve two funds → extract fees /
 - US ETF data via `yfinance`
 - SEC Thailand fund data
 
-## Tech stack (planned)
+## Tech stack
 - Python
-- LlamaIndex / LangChain (RAG + agent)
+- LlamaIndex (RAG + agent)
 - Chroma (vector DB)
-- Ollama or an LLM API
+- Ollama (local LLM, e.g. `llama3.2`)
 - Ragas (RAG evaluation)
 
 ## Roadmap
@@ -47,6 +47,10 @@ _Coming soon._
 ```bash
 git clone https://github.com/promajak/factsheet-rag.git
 cd factsheet-rag
+python -m venv .venv
+.venv\Scripts\activate        # Windows (macOS/Linux: source .venv/bin/activate)
+pip install ollama
+ollama pull llama3.2
 ```
 
 ## Disclaimer
