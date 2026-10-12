@@ -23,10 +23,9 @@ An agent layer handles multi-step queries (retrieve two funds → extract fees /
 3. **Self-running eval** — one script runs the full test set and prints a scorecard (accuracy, citation rate, hallucination rate), re-runnable after each change.
 
 ## Data sources (all public)
-- Thai fund factsheets (SCBAM, Asset Plus, Krungsri) — PDF
-- Finnomena fee pages
-- US ETF data via `yfinance`
-- SEC Thailand fund data
+- Thai fund factsheets, English editions (SCBAM, Krungsri) — PDF
+- US ETF data via `yfinance` (M2)
+- SEC Thailand fund data; Thai-language factsheets (Asset Plus, Finnomena)
 
 ## Tech stack
 - Python
