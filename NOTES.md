@@ -20,3 +20,10 @@ Lesson: always inspect a few chunks. The script worked, but the output was garba
   (KFNDQ-A: 1.0057%). "Not over" = legal max, NOT the real fee → good test case.
 - Statistics block: values and labels extracted in separate lists, so pairing is by
   position only. Risk of wrong answers; revisit extraction if eval shows errors here.
+- KFNDQ-A: policy = dynamic hedging (p.1), actual = 88.09% hedged as of Aug 2026 (p.2).
+  Good test: answer should give both policy and current ratio.
+
+
+  ** when chunking, make sure to not exclude the transitioning words e.g. normally, usually etc 
+
+  semantics
