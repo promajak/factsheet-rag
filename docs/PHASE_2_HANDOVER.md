@@ -3,7 +3,7 @@
 **Release date** 25 November 2026
 **Branch** `phase-1-functional-rag` · **Baseline** `baa2f9a` · **Laptop work preserved in** `db2a5cd`
 
-The local CLI collects, indexes and answers questions over 11 original documents for 10 U.S.-listed products. Each accepted factual excerpt carries its issuer, fund, document type, document date, physical page, URL and snapshot identifier. The release archive includes Git history, the first corpus and the Thai archive. Publishing this branch to the private GitHub remote requires an authenticated session.
+The local CLI collects, indexes and answers questions over 11 original documents for 10 U.S.-listed products. Each accepted factual excerpt carries its issuer, fund, document type, document date, physical page, URL and snapshot identifier. The release archive includes Git history, the first corpus and the Thai archive. The branch is committed locally. Automatic approval review blocked the push because the remote and the permitted archived data had not been explicitly confirmed. GitHub authentication is also pending.
 
 ## Repository review and decisions
 
@@ -74,6 +74,6 @@ The case set establishes those behaviors on these document editions. A larger ev
 - The embedder can truncate long token sequences in dense numeric tables even with 76-word chunks. Full page-bound chunk text remains available for lexical ranking and citation. Inspect retrieval on such pages before changing window sizes.
 - SQLite scans filtered vectors exactly. A full rebuild suits this corpus. Indexing cost and query latency should be measured on a larger corpus before adding incremental indexing or a dedicated vector database.
 - The URLs can roll to a later reporting period. The release PDF seed preserves the tested edition. Keep distinct editions in the register when past answers need to remain reproducible. The SMH rendering signature checks only the supported text and rendered appearance at the configured resolution.
-- Publish the verified branch from an authenticated Git session with `git push -u origin phase-1-functional-rag`. The project remains single-user and local.
+- Publication is pending confirmation of the destination and payload. The configured remote is `promajak/factsheet-rag`; tracked changes include code, tests, notes, documentation, and the active and archived source registers. The 21 PDFs are excluded from Git.
 
 **Phase 2 starting exercise.** Run `search` for the VOO fee, open the cited PDF page, then follow the same chunk through `retrieve.py`, `answer.py` and `test_corpus.py`. This traces one verified answer from the document to the terminal.
