@@ -219,3 +219,6 @@ __marimo__/
 
 # Fund factsheets (link sources in README instead)
 *.pdf
+
+# Locally cached, versioned documents and search index
+.rag/

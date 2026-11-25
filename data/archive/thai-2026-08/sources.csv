@@ -1,0 +1,11 @@
+file,fund,amc,url,as_of,hedged,dividend
+scbam_scbsp500_2026-08.pdf,SCBS&P500,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBSP500_SUM_EN.pdf,2026-08,yes,yes
+scbam_scbsp500a_2026-08.pdf,SCBS&P500A,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBSP500A_SUM_EN.pdf,2026-08,yes,no
+ksam_kfsp500mfx_2026-08.pdf,KF-SP500MFX,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KF-SP500MFX_EN.pdf,2026-08,no,no
+ksam_kfusindfxa_2026-08.pdf,KFUSINDFX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFUSINDFX-A_EN.pdf,2026-08,no,no
+ksam_kfusindxa_2026-08.pdf,KFUSINDX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFUSINDX-A_EN.pdf,2026-08,yes,no
+ksam_kfndqa_2026-08.pdf,KFNDQ-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFNDQ-A_EN.pdf,2026-08,dynamic,no
+ksam_kfworldindxa_2026-08.pdf,KF-WORLD-INDX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KF-WORLD-INDX-A_EN.pdf,2026-08,dynamic,no
+scbam_scbndqa_2026-08.pdf,SCBNDQ(A),SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBNDQ(A)_SUM_EN.pdf,2026-08,yes,no
+scbam_scbworlda_2026-08.pdf,SCBWORLD(A),SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBWORLD(A)_SUM_EN.pdf,2026-08,yes,no
+scbam_scbfixeda_2026-08.pdf,SCBFIXEDA,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBFIXEDA_SUM_EN.pdf,2026-08,dynamic,no
