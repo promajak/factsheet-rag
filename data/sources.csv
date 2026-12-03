@@ -1,11 +1,12 @@
-file,fund,amc,url,as_of,hedged,dividend
-scbam_scbsp500_2026-08.pdf,SCBS&P500,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBSP500_SUM_EN.pdf,2026-08,yes,yes
-scbam_scbsp500a_2026-08.pdf,SCBS&P500A,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBSP500A_SUM_EN.pdf,2026-08,yes,no
-ksam_kfsp500mfx_2026-08.pdf,KF-SP500MFX,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KF-SP500MFX_EN.pdf,2026-08,no,no
-ksam_kfusindfxa_2026-08.pdf,KFUSINDFX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFUSINDFX-A_EN.pdf,2026-08,no,no
-ksam_kfusindxa_2026-08.pdf,KFUSINDX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFUSINDX-A_EN.pdf,2026-08,yes,no
-ksam_kfndqa_2026-08.pdf,KFNDQ-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KFNDQ-A_EN.pdf,2026-08,dynamic,no
-ksam_kfworldindxa_2026-08.pdf,KF-WORLD-INDX-A,KSAM,https://www.krungsriasset.com/DataWeb/AYFWeb/en/pdf/FFS_KF-WORLD-INDX-A_EN.pdf,2026-08,dynamic,no
-scbam_scbndqa_2026-08.pdf,SCBNDQ(A),SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBNDQ(A)_SUM_EN.pdf,2026-08,yes,no
-scbam_scbworlda_2026-08.pdf,SCBWORLD(A),SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBWORLD(A)_SUM_EN.pdf,2026-08,yes,no
-scbam_scbfixeda_2026-08.pdf,SCBFIXEDA,SCBAM,https://www.scbam.com/medias/fund-doc/summary-prospectus/SCBFIXEDA_SUM_EN.pdf,2026-08,dynamic,no
+ticker,fund_name,provider,asset_class,strategy,document_type,publication_date,as_of_date,source_url,verified_on,pages,sha256,edition_signature
+VOO,Vanguard S&P 500 ETF,Vanguard,Equity,U.S. large-cap,fact_sheet,,2026-09-30,https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F0968.pdf,2026-11-25,2,e96f5ad4c4aee46c64a609ff3fcab58e246e9e6b94f49b4986cb808b5ee82286,
+VTI,Vanguard Morningstar Total Stock Market ETF,Vanguard,Equity,U.S. total market,fact_sheet,,2026-09-30,https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F0970.pdf,2026-11-25,2,0023c21e81aae5578890497e997e1f1c4bc3362b308567cac56c217c82bfa1f0,
+VT,Vanguard Total World Stock ETF,Vanguard,Equity,Global all-cap,fact_sheet,,2026-09-30,https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3141.pdf,2026-11-25,2,e3d4e8e5577971634e1733e3712ef32f61f9cfb90b3b8cb8d578f2aa3a1a9dd4,
+VXUS,Vanguard Total International Stock ETF,Vanguard,Equity,International ex-U.S.,fact_sheet,,2026-09-30,https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3369.pdf,2026-11-25,2,5df5cd9586c0139bfcb1368c4be4f0eab2b246f8166204faf4bd55b793d30c2b,
+BND,Vanguard Total Bond Market ETF,Vanguard,Fixed income,U.S. aggregate investment-grade bonds,fact_sheet,,2026-09-30,https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F0928.pdf,2026-11-25,2,7fea784f253c207d878750da4ebdfe004ff50a9756853180406f0bfcd0d8e030,
+QQQ,"Invesco QQQ Trust, Series 1",Invesco,Equity,Nasdaq-100,summary_prospectus,2025-12-22,,https://www.prospectusdocs.com/eol/docman?funddocid=3951011,2026-11-25,4,2dce5572ddc1da8a2243c75d61f02a139c3f6aa40c7d0d18f87ae9d92e340bad,
+QQQ,"Invesco QQQ Trust, Series 1",Invesco,Equity,Nasdaq-100,product_overview,2026-10,2026-09-30,https://www.invesco.com/us-rest/contentdetail?contentId=841e411c-a1eb-4541-8cb8-0fa603abea81&dnsName=us,2026-11-25,2,ffcc0f3f0b8cf6989f75dd264625b5403edef04b7453d88c4234a9f0b0f89597,
+IVV,iShares Core S&P 500 ETF,iShares by BlackRock,Equity,U.S. large-cap,fact_sheet,,2026-09-30,https://www.blackrock.com/us/individual/literature/fact-sheet/ivv-ishares-core-s-p-500-etf-fund-fact-sheet-en-us.pdf,2026-11-25,4,9f9e6d9a8c44d2b54fb4cf2340c76127b7522b2b34ef1a8573734934ef03a1d0,
+SCHD,Schwab U.S. Dividend Equity ETF,Schwab Asset Management,Equity,U.S. dividend equity,fact_sheet,,2026-09-30,https://bynder.schwab.com/m/3fc90e8c7dd8c3f7/,2026-11-25,2,f3cd8b840ec1e199f050a13c310c9678ef5f2ee6c81240e1b6c45bc4252d3c4c,
+GLD,SPDR Gold Shares,SPDR / State Street,Commodity,Physical gold,fact_sheet,,2026-09-30,https://www.ssga.com/library-content/products/factsheets/etfs/us/factsheet-us-en-gld.pdf,2026-11-25,3,5f4cbe2bb7093c91d31c3f3adebd7bbbbdfc18e6a652e600bc09bb8c4490c88d,
+SMH,VanEck Semiconductor ETF,VanEck,Equity,Semiconductors,fact_sheet,,2026-10-31,https://www.vaneck.com/us/en/investments/semiconductor-etf-smh-fact-sheet.pdf,2026-11-25,2,3638180feb6ee24dfa43640292b2d6253b85576990866c4feedd5760e44d3a01,7ebfec28d9bf69324663824a0b88d438452e251029f89fc14005b964f42eda95
